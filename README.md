@@ -1,4 +1,4 @@
-# MultiTerm Astro 🎨⚡️ test
+# MultiTerm Astro 🎨⚡️
 
 **MultiTerm** is an Astro blog theme designed for coders who love their color schemes. Easily theme your whole website with your favorite color schemes and have your prose rendered with a nod to the aesthetics of raw markdown.
 
