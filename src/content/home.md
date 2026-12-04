@@ -5,4 +5,4 @@ avatarImage:
 githubCalendar: 'stelcodes'
 ---
 
-Welcome to my blog! I’m Mike, you can also call me Jelly. Interested in cybersecurity and love exploring linux!
+Welcome to my blog! I’m Mike, you can also call me Jelly. Interested in cybersecurity and love exploring linux.
