@@ -14,7 +14,7 @@ title: 關於我 | About Myself
 - 看動漫
 - 畫畫 (很想畫但最近很忙QQ)
 ## 學習 | Learning
-Python、C、Shell script、Linux exploring、web security、CTF、還有很多有關資安方面的東西正在探索。
+Python、C、Shell script、Linux exploring、web security、CTF、還有很多有關資安方面的東西正在探索...
 
 ## To be updated...
 I will update more information about myself in the future days. (If I got time to write :P)  
